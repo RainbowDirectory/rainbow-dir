@@ -1,0 +1,12 @@
+# VS Code
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Node (if applicable)
+node_modules/
+dist/
+build/
+.env
